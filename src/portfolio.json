@@ -1,0 +1,432 @@
+{
+  "profile": {
+    "name": "Rasadhi Sanchala",
+    "initials": "RS",
+    "roles": [
+      "Full-Stack Developer",
+      "Software Engineering Undergraduate",
+      "Backend & API Developer"
+    ],
+    "headline": "Open to Associate Software Engineer and Software Engineer roles",
+    "summary": "Fueled by curiosity, driven by logic, and always looking for a better way to build.",
+    "email": "sanchala1017@gmail.com",
+    "github": "https://github.com/RasadhiSanchala",
+    "linkedin": "https://www.linkedin.com/in/sanchala-o-p-r/",
+    "medium": "https://medium.com/@rasadhi1017",
+    "cv": "documents/RasadhiCV.pdf",
+    "about": [
+      "I’m a Software Engineering undergraduate with six months of industry experience in full-stack development, contributing to enterprise applications, interactive dashboards and system integration. I’m passionate about building scalable, reliable and maintainable software that solves real-world problems."
+    ]
+  },
+  "proof": [
+    ["Experience", "6-month Software Engineering internship"],
+    ["Delivery", "Enterprise dashboards and hotel microservices"],
+    ["Core stack", "Next.js, Angular, React, TypeScript, NestJS"],
+    ["Backend", "REST APIs, PostgreSQL, RabbitMQ, Node.js"],
+    ["Academics", "B.Sc. (Hons.) Software Engineering; GPA 3.65/4.00"]
+  ],
+  "education": [
+    [
+      "B.Sc. (Hons.) Software Engineering",
+      "Jul 2023 – Present",
+      "University of Kelaniya, Sri Lanka",
+      "Current GPA: 3.65/4.00 · Advanced Web Applications, Mobile Computing Applications, Data Science & Engineering Applications"
+    ],
+    [
+      "GCE A/L — Physical Science Stream",
+      "2012 – 2020",
+      "President College, Matara",
+      "Z-score: 1.59 · Combined Mathematics: B · Physics: A · Chemistry: B"
+    ]
+  ],
+  "experience": {
+    "title": "Software Engineering Intern · Atlato (Pty) Ltd",
+    "period": "Aug 2025 – Feb 2026",
+    "summary": "Six-month internship contributing to enterprise software systems including TuneUp, Matrix and Crew, with a focus on workflow-based features and frontend–backend integration.",
+    "highlights": [
+      "Participated in requirements gathering, SRS documentation and ERD-based database design.",
+      "Developed enterprise UI modules, grid dashboards and live dashboards using Angular.",
+      "Implemented inspection workflows, service task flows, part transactions, alerts and crew leave template management.",
+      "Integrated frontend components with backend services and contributed to component and system testing.",
+      "Worked across the software development life cycle with an emphasis on usability, maintainability and accuracy."
+    ],
+    "stack": ["Angular", "TypeScript", "Node.js", "Express.js", "MySQL"],
+    "website": "https://atlato.com/",
+    "letter": "https://drive.google.com/file/d/1OfeeRlUR5qPmJ01MGLbvaNlPlZnBJW7A/view?usp=drive_link"
+  },
+  "projects": [
+    {
+      "slug": "forever-hotel",
+      "title": "Forever Hotel Management System",
+      "category": "Web / Microservices",
+      "ownership": "Group",
+      "summary": "Six connected systems run hotel operations. I built the Front Desk System and developed menu management and service time windows for the kitchen team.",
+      "stack": [
+        "Next.js",
+        "NestJS",
+        "TypeScript",
+        "PostgreSQL",
+        "RabbitMQ",
+        "Docker"
+      ],
+      "featured": true,
+      "case": true,
+      "github": "https://github.com/forever-hotel"
+    },
+    {
+      "slug": "bakehouse",
+      "case": true,
+      "title": "BakeHouse E-Commerce",
+      "category": "Web / E-Commerce",
+      "ownership": "Individual",
+      "summary": "Secure e-commerce platform with catalog, customer accounts, cart and order workflows, Google OAuth and administrator features.",
+      "stack": [
+        "Angular",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "JWT",
+        "Google OAuth"
+      ],
+      "github": "https://github.com/RasadhiSanchala/Secure-Ecommerce-App",
+      "demo": "https://secure-ecommerce-app.vercel.app/"
+    },
+    {
+      "slug": "passmyfuel",
+      "case": true,
+      "title": "PassMyFuel",
+      "category": "Web / Fuel management",
+      "ownership": "Group",
+      "summary": "Fuel quota management platform for registration, QR-based fuel requests, station administration, complaints and consumption analytics.",
+      "stack": ["React", "Spring Boot", "Java", "MySQL", "Bootstrap", "Twilio"],
+      "github": "https://github.com/pubudu2003060/SENG-22212-Group-Project"
+    },
+    {
+      "slug": "budget-buddy",
+      "case": true,
+      "title": "Budget Buddy",
+      "category": "Web / Personal finance",
+      "ownership": "Individual",
+      "summary": "MERN personal income and expense tracker with secure sign-in, financial dashboards, profile images and Excel exports.",
+      "stack": [
+        "MongoDB",
+        "Express.js",
+        "React",
+        "Node.js",
+        "Tailwind CSS",
+        "JWT"
+      ],
+      "github": "https://github.com/RasadhiSanchala/Budget-Buddy",
+      "demo": "https://budget-buddy-mauve-rho.vercel.app/"
+    },
+    {
+      "slug": "journeylk",
+      "case": true,
+      "title": "JourneyLK",
+      "category": "Progressive web app",
+      "ownership": "Individual",
+      "summary": "Sri Lankan travel guide with destination filtering, favorites, geolocation, map directions, installation and offline access.",
+      "stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "PWA",
+        "Geolocation API"
+      ],
+      "github": "https://github.com/RasadhiSanchala/journeylk-progressive-web-app",
+      "demo": "https://journeylk.vercel.app/"
+    },
+    {
+      "slug": "luxeaura",
+      "case": true,
+      "title": "Luxeaura",
+      "category": "Web / E-Commerce",
+      "summary": "Multi-portal shopping platform for customers, administrators and suppliers, including product inventory, purchases, orders and sales workflows.",
+      "stack": ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
+      "github": "https://lnkd.in/dqSHdN5k",
+      "githubLabel": "Project link"
+    },
+    {
+      "slug": "mytasko",
+      "case": true,
+      "title": "MyTasko",
+      "category": "Mobile / Productivity",
+      "ownership": "Individual",
+      "summary": "Task manager app with task creation, updates, completion, filtering and local data persistence.",
+      "stack": [
+        "React Native",
+        "TypeScript",
+        "AsyncStorage",
+        "React Navigation"
+      ],
+      "github": "https://github.com/RasadhiSanchala/Task-Manager-App"
+    },
+    {
+      "slug": "passmyfuel-mobile",
+      "case": true,
+      "title": "PassMyFuel QR App",
+      "category": "Mobile / Fuel management",
+      "ownership": "Group",
+      "summary": "Mobile workflow for fuel station personnel to scan customer QR codes, check remaining quota and eligible refill dates.",
+      "stack": ["Flutter", "Dart", "MySQL", "QR Codes"],
+      "github": "https://github.com/pubudu2003060/SENG-22212-Group-Project"
+    },
+    {
+      "slug": "habitdone",
+      "case": true,
+      "title": "HabitDone",
+      "category": "Mobile / Lifestyle",
+      "ownership": "Individual",
+      "summary": "Habit tracking app with local authentication, daily and weekly habits, filtering, streaks and progress summaries.",
+      "stack": [
+        "React Native",
+        "TypeScript",
+        "AsyncStorage",
+        "React Navigation"
+      ],
+      "github": "https://github.com/RasadhiSanchala/HabbitTracker"
+    },
+    {
+      "slug": "kiddo",
+      "title": "KIDDO",
+      "category": "UI/UX / Education",
+      "summary": "Interactive children's learning application prototype designed around playful visuals, clear interfaces and intuitive interaction.",
+      "stack": ["Figma", "UI Design", "Prototyping"],
+      "figma": "https://www.figma.com/design/g8UKuPun4RmB4bpJben7tP/interactive-application-development?node-id=101-188&t=EyKvVIbk2mtT5h9A-1"
+    },
+    {
+      "slug": "portfolio-design",
+      "title": "Personal Portfolio Design",
+      "category": "UI/UX / Web",
+      "ownership": "Individual",
+      "summary": "Portfolio interface design with professional presentation of projects, experience and skills.",
+      "stack": ["Figma", "UI Design", "Prototyping"],
+      "figma": "https://www.figma.com/design/3ziZfeIBfhOPKG9Z9UmOLr/portfolio?node-id=0-1&t=6aw6JxRUBZhh97h3-1"
+    },
+    {
+      "slug": "mytasko-design",
+      "title": "MyTasko UI Design",
+      "category": "UI/UX / Mobile",
+      "ownership": "Individual",
+      "summary": "Mobile task management prototype with intuitive screen flows, user-friendly components and task editing interactions.",
+      "stack": ["Figma", "UI Design", "User Flow", "Prototyping"],
+      "figma": "https://www.figma.com/design/kAsgSdWrAHEBa6UphlJ97k/Mobile-To-Do-App---SE-2021-021?node-id=0-1&t=bEr5no4PmqkgmsgQ-1"
+    },
+    {
+      "slug": "calculator",
+      "case": true,
+      "title": "Calculator",
+      "category": "Web / JavaScript",
+      "ownership": "Individual",
+      "summary": "Responsive calculator for basic arithmetic operations with a straightforward interface.",
+      "stack": ["HTML", "CSS", "JavaScript"],
+      "github": "https://github.com/RasadhiSanchala/Calculator"
+    },
+    {
+      "slug": "todo-list",
+      "case": true,
+      "title": "To-Do List",
+      "category": "Web / JavaScript",
+      "ownership": "Individual",
+      "summary": "Daily task organizer for adding, editing and removing tasks.",
+      "stack": ["HTML", "CSS", "JavaScript"],
+      "github": "https://github.com/RasadhiSanchala/Todo-List"
+    },
+    {
+      "slug": "rock-paper-scissors",
+      "case": true,
+      "title": "Rock-Paper-Scissors",
+      "category": "Web / JavaScript",
+      "ownership": "Individual",
+      "summary": "Interactive browser game with computer-generated moves and immediate result feedback.",
+      "stack": ["HTML", "CSS", "JavaScript"],
+      "github": "https://github.com/RasadhiSanchala/Rock-Paper-Scissor-Game"
+    }
+  ],
+  "coreStack": [
+    "TypeScript",
+    "JavaScript",
+    "Next.js",
+    "React",
+    "Angular",
+    "Node.js",
+    "NestJS",
+    "PostgreSQL",
+    "MySQL",
+    "Git",
+    "Docker"
+  ],
+  "techGroups": [
+    [
+      "Frontend",
+      [
+        "Next.js",
+        "React",
+        "Angular",
+        "HTML",
+        "CSS",
+        "TypeScript",
+        "JavaScript",
+        "Tailwind CSS",
+        "Ant Design",
+        "Bootstrap"
+      ],
+      "Enterprise interfaces, responsive web applications and hotel operations dashboards."
+    ],
+    [
+      "Backend & APIs",
+      [
+        "NestJS",
+        "Node.js",
+        "Express.js",
+        "Java",
+        "Spring Boot",
+        "PHP",
+        "REST APIs",
+        "JWT"
+      ],
+      "Modular services, secured endpoints and API integration."
+    ],
+    [
+      "Databases & persistence",
+      ["PostgreSQL", "Neon", "TypeORM", "MySQL", "MongoDB", "Redis"],
+      "Data modeling, migrations, queries and persistence."
+    ],
+    [
+      "Mobile development",
+      ["React Native", "Flutter", "Dart", "AsyncStorage", "PWA"],
+      "Mobile task and habit applications, QR workflows and offline access."
+    ],
+    [
+      "DevOps & delivery",
+      [
+        "Docker",
+        "Git",
+        "GitHub",
+        "GitHub Actions",
+        "Bitbucket",
+        "RabbitMQ",
+        "Socket.IO"
+      ],
+      "Containerized development, CI checks and asynchronous integration."
+    ],
+    [
+      "Tools & quality",
+      [
+        "Jest",
+        "Postman",
+        "Apidog",
+        "Figma",
+        "VS Code",
+        "IntelliJ IDEA",
+        "WebStorm",
+        "Android Studio"
+      ],
+      "Interface prototyping, debugging, test automation and documentation."
+    ]
+  ],
+  "capabilities": [
+    "Full-stack feature development using modular frontend and backend architecture.",
+    "REST API design, service integration and authentication-aware workflows.",
+    "Relational and document database modeling, migrations and data integrity.",
+    "Event-driven communication and realtime notifications using RabbitMQ and Socket.IO.",
+    "Unit, integration and end-to-end testing with CI automation.",
+    "Requirements analysis, SRS documents, ER diagrams and technical documentation.",
+    "Responsive and accessible interfaces translated from user requirements and design prototypes.",
+    "Collaborative Git workflows, debugging, Docker-based integration and release preparation."
+  ],
+  "research": {
+    "title": "Integrating Structural and Textual Semantics for Ontology-Enriched Knowledge Graph Representation Learning",
+    "summary": "Ongoing undergraduate group research investigating how graph structure and textual semantics can be combined for knowledge graph completion. The research explores graph encoders, language-model representations, graph refinement and link prediction; the experimental comparison is still in progress.",
+    "stack": [
+      "PyTorch",
+      "PyTorch Geometric",
+      "RoBERTa",
+      "RGAT",
+      "ComplEx",
+      "Knowledge Graphs",
+      "Representation Learning",
+      "Link Prediction"
+    ],
+    "flow": [
+      "Knowledge graph",
+      "Graph encoding",
+      "Text semantics",
+      "Graph refinement",
+      "Link prediction"
+    ],
+    "github": "https://github.com/Rashmika119/Research-project"
+  },
+  "credentials": [
+    ["GitHub Foundations", "GitHub · Dec 2024 – Dec 2027"],
+    ["JavaScript (Intermediate)", "HackerRank · May 2025"],
+    ["Cloud Computing", "CoDeKu DevOps Academy · Apr 2025"],
+    ["React JavaScript", "Alison · Mar 2025"],
+    ["JavaScript", "HackerRank · Jun 2024"],
+    ["CSS (Basic)", "HackerRank"],
+    ["PHP for Beginners", "Great Learning · Jun 2024"],
+    ["HTML", "Alison · Apr 2024"],
+    ["Diploma in C Programming", "Alison · Nov 2023"],
+    ["User Interface Design with Figma", "Alison"]
+  ],
+  "achievements": [
+    [
+      "Top 5 Team · Inter-Faculty Mathematics Competition 2024",
+      "University of Kelaniya"
+    ],
+    [
+      "Top 10 Team · JuniorHack 2024",
+      "Software Engineering Students’ Association, University of Kelaniya"
+    ]
+  ],
+  "leadership": [
+    [
+      "Head of Membership Development",
+      "IEEE Women in Engineering Student Branch Affinity Group · 2024/25 term",
+      "Supported membership development and engagement within the student community."
+    ],
+    [
+      "PR Coordinator · Ignite Sri Lanka 1.0",
+      "Rotaract Club of University of Kelaniya · from Nov 2024",
+      "Helped communicate agriculture-related project activities and create awareness content."
+    ]
+  ],
+  "articles": [
+    [
+      "Methods for Keeping Code Maintainable",
+      "2026",
+      "Practical maintainability lessons from enterprise software development."
+    ],
+    [
+      "Inside Node.js: The Technology Behind Fast and Real-Time Apps",
+      "Apr 1, 2025",
+      "An introduction to server-side JavaScript and Node.js."
+    ],
+    [
+      "Understanding the Core Concepts of React: A Developer’s Journey",
+      "Mar 31, 2025",
+      "Notes on React fundamentals and building interfaces."
+    ],
+    [
+      "Currently Available Software Licenses",
+      "Jun 22, 2024",
+      "An overview of software licensing and the implications for developers."
+    ],
+    [
+      "Stored Procedures in MySQL",
+      "Feb 23, 2024",
+      "Exploring reusable database-side operations."
+    ],
+    [
+      "Clarifying Database Careers",
+      "Dec 28, 2023",
+      "An introduction to different roles in the database field."
+    ],
+    [
+      "CIA Triad in Cyber Security",
+      "Oct 1, 2023",
+      "Exploring confidentiality, integrity and availability."
+    ]
+  ]
+}
