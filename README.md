@@ -1,26 +1,71 @@
-# Rasadhi Sanchala · Portfolio
+# Rasadhi Sanchala | Software Engineering Portfolio
 
-## Open the website
-Extract the entire ZIP. Open dist/index.html in a modern browser. Keep its neighbouring files and folders together. Navigation uses hash links so project pages work from disk and on static hosts. The CV, cat graphic and fonts work offline. External websites and email need their usual apps or network access.
+[LinkedIn](https://www.linkedin.com/in/sanchala-o-p-r/) · [GitHub](https://github.com/RasadhiSanchala) · [Medium](https://medium.com/@rasadhi1017) · [Email](mailto:sanchala1017@gmail.com) · [My CV](public/documents/RasadhiCV.pdf)
 
-## Edit and rebuild
-Use Node.js 22.12+ or 24 and npm. In this project folder run the following commands.
+Hi, I’m Rasadhi, a Software Engineering undergraduate at the University of Kelaniya in Sri Lanka. During my six-month internship, I built interactive dashboards and connected them to backend services. I’m currently looking for **Associate Software Engineer** and **Software Engineer** roles.
 
-    npm ci
-    npm run dev
+I built this portfolio to share how I work. Each case study walks through a problem, how the application fits together, what I contributed and how I’d test the key workflows.
 
-Run `npm run build` to regenerate dist. Run `npm run preview` to serve the production build locally. Publish the contents of dist on any static host, or use Vercel’s Vite preset with build command `npm run build` and output folder `dist`. The root index.html is the development entry point.
+## Start with Forever Hotel
 
-## Content
-- src/portfolio.json contains the profile, projects, CV path, employment, research, qualifications, writing and links.
-- src/cases.json holds the three hotel case studies. Keep the slug keys in sync with the projects.
-- src/Home.tsx contains the homepage introduction, about layout, sign-off and footer.
-- src/sections.jsx contains the additional sections, directory, detail pages and email form.
-- src/art.jsx maps project order to vector illustrations. The artwork represents project themes and is not a screenshot of running software.
-- public/documents/RasadhiCV.pdf contains the supplied CV. Replacing this file and rebuilding updates all resume buttons.
-- src/style.css contains the theme, typography and responsive rules.
+[Forever Hotel](https://github.com/forever-hotel) is a team project that connects six parts of hotel operations. My work focused on two of them.
 
-The contact form opens a draft in the visitor’s mail application. They choose whether to send it. There is no email API, tracking or server-side storage. Article titles are listed with one Medium profile link because the supplied portfolio did not include individual post URLs. External demos and private repositories may require access.
+- **[Front Desk System](https://github.com/forever-hotel/front-desk)** — I built the frontend and backend workflows for reservations, guest check-in, room assignments, billing and checkout.
+- **[Kitchen Management System](https://github.com/forever-hotel/kitchen-management)** — I developed menu management and the time windows that determine when guests can order each item.
+
+One of the most interesting parts was working out where each service’s responsibilities ended. A guest can order food through one system and settle the bill at reception, so our team had to agree on how those services would exchange information.
+
+## Other projects
+
+The portfolio includes 12 web and mobile case studies and three UI/UX designs. Here are a few more projects to explore.
+
+| Project | What I worked on | Demo |
+| --- | --- | --- |
+| [BakeHouse](https://github.com/RasadhiSanchala/Secure-Ecommerce-App) | Shopping cart, Google sign-in and separate order workflows for customers and administrators | [Open store](https://secure-ecommerce-app.vercel.app/) |
+| [PassMyFuel](https://github.com/pubudu2003060/SENG-22212-Group-Project) | Driver registration and QR generation on the web, plus station registration and QR details in the Flutter app | [Team repository](https://github.com/pubudu2003060/SENG-22212-Group-Project) |
+| [Budget Buddy](https://github.com/RasadhiSanchala/Budget-Buddy) | Income and expense tracking, account balances and transaction summaries | [Open app](https://budget-buddy-mauve-rho.vercel.app/) |
+| [JourneyLK](https://github.com/RasadhiSanchala/journeylk-progressive-web-app) | Attraction search, saved places and location-based discovery across Sri Lanka | [Explore the guide](https://journeylk.vercel.app/) |
+
+I also share my [undergraduate research](https://github.com/Rashmika119/Research-project) on knowledge graph completion. My team is investigating whether combining graph connections with text descriptions helps a model predict missing relationships.
+
+## How I built the portfolio
+
+I used **React, TypeScript, JavaScript, Vite and Tailwind CSS**. Motion handles the page transitions and scroll animations. I keep project summaries and case studies in separate JSON files so I can update the content without changing the page layout.
+
+There’s also a little dinosaur on the homepage. It runs on its own until you take over. Press **Space** or **↑**, click the game, or tap on mobile to jump over the bugs. I built the runner with Canvas and used local storage to remember your best score.
+
+## Run locally
+
+Use Node.js 22.12 or later in the 22.x series, or Node.js 24, with npm.
+
+```bash
+git clone https://github.com/RasadhiSanchala/RasadhiSanchala-Portfolio.git
+cd RasadhiSanchala-Portfolio
+npm ci
+npm run dev
+```
+
+Open the local URL printed by Vite. To build and preview the production version, run these commands in a second terminal from the project root.
+
+```bash
+npm run build
+npm run preview
+```
+
+Vite writes the production site to `dist/`. Deploy the entire folder so the project screenshots, profile photo and CV are available. The contact form opens a draft in the visitor’s email app.
+
+## Code and content
+
+| File | Purpose |
+| --- | --- |
+| [Home.tsx](src/Home.tsx) | Homepage layout, introduction and featured work |
+| [DinoRunner.tsx](src/DinoRunner.tsx) | Canvas animation, controls, collision detection and scoring |
+| [portfolio.json](src/portfolio.json) | Profile, experience, project summaries, research and writing |
+| [cases.json](src/cases.json) | Detailed project case studies |
+| [sections.jsx](src/sections.jsx) | Project filters, detail pages and contact form |
+| [art.jsx](src/art.jsx) | Project screenshots and full-size previews |
+| [style.css](src/style.css) | Typography, responsive layouts and light and dark themes |
 
 ## Credits
-The homepage, navigation, project cards, motion components, design tokens and cat artwork are adapted from Shaik Mohammed Suhaib’s MIT-licensed portfolio at https://github.com/RIxiV1/portfolio. See LICENSE. This adaptation uses React, Vite, Tailwind CSS and Motion. Font licences are included in public/licenses and dist/licenses. The original MIT notice covers the reference work. Personal content and the CV belong to their respective owner.
+
+I adapted the layout and several UI components from [Shaik Mohammed Suhaib’s portfolio](https://github.com/RIxiV1/portfolio). The original [MIT license](LICENSE) and [font licenses](public/licenses/) are included in this repository.
