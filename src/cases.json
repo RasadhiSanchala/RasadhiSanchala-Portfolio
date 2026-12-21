@@ -1,0 +1,563 @@
+{
+  "forever-hotel": {
+    "eyebrow": "Case study · Integrated hotel management",
+    "role": "Full-stack developer / subsystem contributor",
+    "scope": "University group project · 6 subsystems",
+    "status": "Development and demonstration stage",
+    "focus": [
+      "Microservices and shared API gateway",
+      "Reception and kitchen operational workflows",
+      "PostgreSQL persistence and service contracts",
+      "Event-driven integration and quality assurance"
+    ],
+    "problem": "Hotel staff and guests need coordinated workflows across online reservations, reception, food ordering, kitchen operations, worker allocation and management oversight. Separate systems require clear ownership and consistent integration contracts.",
+    "architecture": [
+      "Hotel website / staff and guest apps",
+      "API gateway and authentication",
+      "Six operational services",
+      "PostgreSQL and event messaging"
+    ],
+    "contributions": [
+      "Developed the Front Desk System across frontend and backend, from core workflows to integration and QA.",
+      "Contributed menu management and time-window functionality to Kitchen Management.",
+      "Worked with team members on gateway routes, database contracts, event messaging and integration readiness.",
+      "Prepared technical documentation, test evidence and release-related changes."
+    ],
+    "quality": "The project uses Git-based collaboration, automated checks, Docker-based test environments and documented integration evidence. Individual service checks are not a claim of complete production acceptance.",
+    "outcome": "A six-subsystem university project with separately managed repositories and integrated workflows. My Front Desk and Kitchen Management contributions are detailed above.",
+    "subsystems": [
+      {
+        "name": "Front Desk System",
+        "description": "I built reservation, check-in, room assignment, guest billing and checkout workflows across the frontend and backend.",
+        "github": "https://github.com/forever-hotel/front-desk",
+        "contribution": true,
+        "details": {
+          "eyebrow": "Case study · Front Desk System",
+          "role": "Primary subsystem developer",
+          "scope": "Forever Hotel · receptionist-facing subsystem",
+          "status": "Implemented / demonstration stage",
+          "focus": [
+            "Reservation search and walk-in bookings",
+            "Identity verification and check-in",
+            "Room operations, folio and checkout",
+            "Realtime updates and inter-service integration"
+          ],
+          "problem": "Receptionists need one consistent interface for reservations, guest check-in, room allocation, room changes, charges, checkout and service coordination. The system must protect data integrity while interacting with other hotel services.",
+          "architecture": [
+            "Receptionist UI · Next.js / Ant Design",
+            "API gateway and session-aware requests",
+            "NestJS service / TypeORM",
+            "PostgreSQL · RabbitMQ · Socket.IO"
+          ],
+          "features": [
+            [
+              "Reservation management",
+              "Search existing reservations, view arrivals and departures and create walk-in bookings."
+            ],
+            [
+              "Check-in",
+              "Validate reservations, verify identity details and assign available rooms."
+            ],
+            [
+              "Room operations",
+              "Room-status board, maintenance transitions and room reassignments."
+            ],
+            [
+              "Running folio",
+              "Review room, food and service charges and support checkout workflows."
+            ],
+            [
+              "Service coordination",
+              "Track service requests and escalation workflows with worker-service integration contracts."
+            ],
+            [
+              "Audit & realtime",
+              "Audit records, status updates and event-driven notification handling."
+            ]
+          ],
+          "contributions": [
+            "Designed and implemented the frontend foundation with Next.js, TypeScript and Ant Design.",
+            "Developed NestJS modules, REST endpoints, business validations and TypeORM persistence with PostgreSQL/Neon.",
+            "Implemented receptionist workflows, room-state logic, audit-log hardening and integration contracts.",
+            "Integrated gateway routing, RabbitMQ and realtime updates; contributed automated tests and Docker-based environments."
+          ],
+          "quality": "Documented repository QA evidence includes backend and frontend automated tests, database integration checks, Docker smoke checks and isolated performance scenarios. Live dependencies and production acceptance require separate validation.",
+          "outcome": "A receptionist-facing application with a public demonstration URL and a dedicated code repository. Some external workflows depend on other subsystems and authorized demo credentials."
+        }
+      },
+      {
+        "name": "Kitchen Management System",
+        "description": "I developed menu management and the time windows that determine when guests can order each item.",
+        "github": "https://github.com/forever-hotel/kitchen-management",
+        "contribution": true,
+        "details": {
+          "eyebrow": "Case study · Kitchen Management System",
+          "role": "Menu and time-window developer",
+          "scope": "Forever Hotel · shared subsystem",
+          "status": "Implemented / team demonstration stage",
+          "focus": [
+            "Menu management",
+            "Time-window configuration",
+            "Frontend–backend integration",
+            "Team-owned kitchen event contracts"
+          ],
+          "problem": "Kitchen staff need consistent menu information and configurable time windows to support the food-ordering and preparation workflow. Changes should fit the existing kitchen service without disrupting order handling.",
+          "architecture": [
+            "Kitchen UI · Next.js",
+            "NestJS API",
+            "PostgreSQL persistence",
+            "Food ordering / RabbitMQ integration"
+          ],
+          "features": [
+            [
+              "Menu management",
+              "Manage menu items and menu-related information in the kitchen service."
+            ],
+            [
+              "Time windows",
+              "Manage service periods and time-window configuration used by kitchen operations."
+            ],
+            [
+              "Order queue",
+              "Team-developed kitchen order-processing workflow for preparing and updating food orders."
+            ],
+            [
+              "Kitchen coordination",
+              "Shared order-readiness contracts connect kitchen operations with other hotel subsystems."
+            ]
+          ],
+          "contributions": [
+            "Developed menu management functionality across the relevant UI and service layers.",
+            "Implemented the time-window section and its configuration workflow.",
+            "Integrated the menu and time-window work into the shared kitchen codebase and supported development and testing.",
+            "Collaborated with the team responsible for order-queue and authentication features."
+          ],
+          "quality": "The kitchen subsystem uses a shared Git workflow, a NestJS backend, PostgreSQL and Docker for service operation. My case study focuses on my own menu and time-window work rather than claiming sole ownership of the full kitchen subsystem.",
+          "outcome": "A kitchen subsystem within Forever Hotel, with menu and time-window features delivered by me as part of a collaborative development project. The repository provides the implementation and local setup instructions."
+        }
+      },
+      {
+        "name": "Hotel Website",
+        "description": "Guest-facing booking and hotel discovery.",
+        "github": "https://github.com/forever-hotel/hotel-website"
+      },
+      {
+        "name": "Manager Dashboard",
+        "description": "Administration and operational oversight.",
+        "github": "https://github.com/forever-hotel/manager-dashboard"
+      },
+      {
+        "name": "Food Ordering System",
+        "description": "Guest food ordering and charge integration.",
+        "github": "https://github.com/forever-hotel/food-ordering"
+      },
+      {
+        "name": "Worker Management",
+        "description": "Service tasks and worker allocation.",
+        "github": "https://github.com/forever-hotel/worker-management"
+      }
+    ]
+  },
+  "bakehouse": {
+    "role": "Full-stack developer",
+    "scope": "Web / E-Commerce",
+    "status": "Individual project",
+    "problem": "A bakery customer needs to follow an order after checkout. Staff need a wider view of incoming orders and a way to update their status. Putting both tasks behind the same controls risks exposing another customer’s order.",
+    "architecture": [
+      "Angular storefront",
+      "Express routes",
+      "Authentication and role checks",
+      "MongoDB"
+    ],
+    "focus": [
+      "Angular Signals manage interface state as shoppers browse and update their cart.",
+      "The API separates personal order routes from administrator routes. Staff requests pass through both authentication and role checks."
+    ],
+    "features": [
+      [
+        "Shopping cart",
+        "Customers review their selections before submitting an order."
+      ],
+      [
+        "Order history",
+        "A signed-in shopper can open an individual order from their own history."
+      ],
+      [
+        "Staff queue",
+        "Administrators can review orders across accounts and update their status."
+      ]
+    ],
+    "contributions": [
+      "Built the Angular shopping flow from product discovery to checkout.",
+      "Connected account sign-in and Google OAuth to the backend.",
+      "Implemented separate customer and administrator order endpoints."
+    ],
+    "quality": "Place an order, then check its visibility from a second customer account. Try the administrator route with a customer token. Update the order as an administrator and check the customer’s history again.",
+    "outcome": "Customers can return to a submitted order, while staff can manage fulfillment from a shared queue."
+  },
+  "passmyfuel": {
+    "role": "Web developer · User portal",
+    "scope": "Web / Fuel management",
+    "status": "Group project",
+    "problem": "A driver has to register a vehicle and present its fuel entitlement at a station. The portal needs to carry the correct vehicle identity from registration to QR generation without asking the driver to re-enter it.",
+    "architecture": [
+      "React user portal",
+      "Spring Boot API",
+      "Vehicle and quota records",
+      "Customer QR code"
+    ],
+    "focus": [
+      "The user and administrator portals share a backend with separate responsibilities.",
+      "The registration flow keeps the vehicle identifier in session storage for subsequent steps."
+    ],
+    "features": [
+      [
+        "Registration",
+        "Drivers enter their details and request a one-time verification code."
+      ],
+      [
+        "Fuel pass",
+        "The user portal generates a QR code for use at the station."
+      ],
+      [
+        "Administration",
+        "The team’s dashboard brings together station activity, quota controls and fuel transactions."
+      ]
+    ],
+    "contributions": [
+      "Connected registration forms to the API and added the OTP request action.",
+      "Stored the vehicle identifier in the session and developed the QR generation page.",
+      "Updated form error messages so drivers could correct their entries in context."
+    ],
+    "quality": "Try an invalid verification code and retry. Register a vehicle, return to the QR page and confirm the pass belongs to that vehicle. Start a new session and check that the old vehicle is no longer selected.",
+    "outcome": "A driver can move from registration to a scannable pass. The companion Flutter app handles the station side of the same workflow."
+  },
+  "budget-buddy": {
+    "role": "Full-stack developer",
+    "scope": "Web / Personal finance",
+    "status": "Individual project",
+    "problem": "A long transaction list makes it hard to answer two everyday questions. How much money is left, and which recent entries explain the balance?",
+    "architecture": [
+      "React dashboard",
+      "Express API",
+      "MongoDB queries",
+      "Summary cards and charts"
+    ],
+    "focus": [
+      "Income and expenses have separate routes. A dashboard endpoint combines their results for the signed-in user.",
+      "The overview uses distinct reporting windows for income over 60 days and expenses over 30 days."
+    ],
+    "features": [
+      [
+        "Transaction entry",
+        "Users record income and expenses with dates and amounts."
+      ],
+      [
+        "Balance overview",
+        "Summary cards show income, expenses and the resulting balance."
+      ],
+      [
+        "Recent activity",
+        "A combined list puts recent transactions next to the charts."
+      ]
+    ],
+    "contributions": [
+      "Built the authenticated React routes and transaction forms.",
+      "Implemented user-specific dashboard queries and combined the recent entries from both collections.",
+      "Connected the summary response to cards and chart views."
+    ],
+    "quality": "Record income of 5,000 and an expense of 1,200 on a new account. Check for a balance of 3,800. Compare transactions just inside and outside each reporting window and repeat with another account.",
+    "outcome": "Users can trace a balance back to individual transactions and compare recent activity without compiling a separate spreadsheet."
+  },
+  "journeylk": {
+    "role": "Web developer · Progressive web app",
+    "scope": "Progressive web app",
+    "status": "Individual project",
+    "problem": "A traveler might start with a city name, narrow the search to one category, then decide what to visit based on distance. The shortlist needs to survive a browser restart.",
+    "architecture": [
+      "Next.js interface",
+      "Attractions API route",
+      "Local attraction dataset",
+      "Search and detail views"
+    ],
+    "focus": [
+      "A Next.js route filters a local dataset and supports individual attraction lookups by ID.",
+      "The browser stores favorites locally. Nearby results use location permission, while ordinary browsing works independently."
+    ],
+    "features": [
+      [
+        "Discovery",
+        "Search covers attraction names, cities, locations and categories."
+      ],
+      [
+        "Trip planning",
+        "Details include opening hours, entry fees, visitor tips and directions."
+      ],
+      [
+        "Nearby places",
+        "The app uses the traveler’s position to calculate distances."
+      ]
+    ],
+    "contributions": [
+      "Built the search route with combined category and text filtering and a 404 response for unknown IDs.",
+      "Implemented saved places and preferences using local storage.",
+      "Designed mobile navigation and added a web app manifest."
+    ],
+    "quality": "Combine a city search with a category, request a missing attraction and reload a saved favorite. Test the Nearby view over HTTPS with location permission both granted and denied.",
+    "outcome": "Travelers can build a shortlist on their device and open directions from the same guide. The attraction data comes from a local collection."
+  },
+  "luxeaura": {
+    "role": "Web developer · Accounts and product discovery",
+    "scope": "Web / E-Commerce",
+    "status": "Group project",
+    "problem": "Beauty shoppers often know the concern they want to address before they know a product name. The browsing experience needs to support that starting point while keeping a large catalog manageable.",
+    "architecture": [
+      "Browser",
+      "PHP storefront",
+      "MySQL product queries",
+      "Product and cart views"
+    ],
+    "focus": [
+      "Concern-based sections organize products by areas such as face, hair and lips.",
+      "Pagination limits the number of items shown together. Product queries bring pricing and discount information into the storefront."
+    ],
+    "features": [
+      [
+        "Shop by concern",
+        "Shoppers browse relevant product groups and move between result pages."
+      ],
+      [
+        "Account access",
+        "The account flow includes registration, sign-in and Google login."
+      ],
+      [
+        "Cart",
+        "Customers can review quantities and remove items before ordering."
+      ]
+    ],
+    "contributions": [
+      "Developed the sign-up and sign-in interfaces and Google login integration.",
+      "Built and styled the Shop by Concern sections and added pagination.",
+      "Created the confirmation and privacy policy screens."
+    ],
+    "quality": "Navigate from the first to the final page of a category, then switch categories. Check sign-in with valid and invalid details and verify that changing cart quantities updates the displayed selection.",
+    "outcome": "Customers can browse by concern and move from discovery to a shopping cart. My work focused on product navigation and account access."
+  },
+  "mytasko": {
+    "role": "Mobile developer",
+    "scope": "Mobile / Productivity",
+    "status": "Individual project",
+    "problem": "When a task moves from ongoing to completed, every list needs to reflect that change. A user should also be able to close the app and resume with the same tasks.",
+    "architecture": [
+      "React Native screens",
+      "Task context",
+      "React state",
+      "AsyncStorage"
+    ],
+    "focus": [
+      "A shared provider holds one task collection for the home, ongoing and completed screens.",
+      "Updates target a task by ID so two tasks can share a title without affecting each other."
+    ],
+    "features": [
+      [
+        "Task capture",
+        "Each task has a title and supporting notes."
+      ],
+      [
+        "Editing",
+        "A modal lets users revise the selected task."
+      ],
+      [
+        "Completion",
+        "A checkbox moves an item between the ongoing and completed views."
+      ]
+    ],
+    "contributions": [
+      "Built the task entry and editing screens with React Native and TypeScript.",
+      "Centralized creation, editing, deletion and completion in the task provider.",
+      "Connected the provider to device storage to restore tasks on launch."
+    ],
+    "quality": "Create two tasks with identical names. Edit one, complete the other and restart the app. Reopen the completed task and check both filtered lists.",
+    "outcome": "Users can manage tasks across multiple screens and retain their list on the same device without a backend account."
+  },
+  "passmyfuel-mobile": {
+    "role": "Flutter developer · Station registration and QR details",
+    "scope": "Mobile / Fuel management",
+    "status": "Group project",
+    "problem": "At a fuel station, staff need to confirm the vehicle, fuel type and remaining allowance before dispensing fuel. The screen must distinguish the original allocation from the amount still available.",
+    "architecture": [
+      "Station app",
+      "QR scanner",
+      "Customer quota lookup",
+      "Fuel issue screen"
+    ],
+    "focus": [
+      "The details screen separates read-only identity fields from the remaining allowance and eligible days.",
+      "A positive remaining balance enables the next step. The quota record identifier follows the selection into the dispensing flow."
+    ],
+    "features": [
+      [
+        "Station onboarding",
+        "Registration collects station details and submits them to the backend."
+      ],
+      [
+        "QR review",
+        "Staff can check the vehicle number, fuel type, eligible days and remaining liters."
+      ],
+      [
+        "Next action",
+        "Staff can return to scanning or continue to fuel entry when a balance remains."
+      ]
+    ],
+    "contributions": [
+      "Built the station registration form and connected it to backend APIs.",
+      "Developed the QR details interface and connected navigation to the fuel entry screen."
+    ],
+    "quality": "Scan records with zero and positive balances. Verify the displayed fuel type and vehicle number, then check that the next screen receives the correct quota identifier. Return and scan a different vehicle.",
+    "outcome": "The app gives station staff a single review step between scanning a driver’s pass and recording fuel distribution."
+  },
+  "habitdone": {
+    "role": "Mobile developer",
+    "scope": "Mobile / Lifestyle",
+    "status": "Individual project",
+    "problem": "A habit repeats, so marking it complete today should preserve its history and leave future dates available. The app also needs to work without a network connection.",
+    "architecture": [
+      "React Native screens",
+      "Habit provider",
+      "Date-indexed completion records",
+      "AsyncStorage"
+    ],
+    "focus": [
+      "Habit definitions and completion history are stored separately.",
+      "Each date maps to a list of habit IDs. Toggling a habit changes its membership for that date."
+    ],
+    "features": [
+      [
+        "Scheduling",
+        "Users define daily or weekly habits and can revise their names."
+      ],
+      [
+        "Daily dashboard",
+        "Filters separate pending and completed habits."
+      ],
+      [
+        "Progress",
+        "Completion records support progress summaries across dates."
+      ]
+    ],
+    "contributions": [
+      "Built the habit provider and local storage routines in TypeScript.",
+      "Implemented date-specific completion toggles and filtered dashboard views.",
+      "Added a local profile flow for the prototype."
+    ],
+    "quality": "Complete a habit twice to confirm the second tap reverses the first. Mark it on consecutive dates, rename it and restart the app to check its history.",
+    "outcome": "Users can review recurring activities on one device. Profiles and history remain local, with no cloud synchronization."
+  },
+  "calculator": {
+    "role": "Frontend developer",
+    "scope": "Web / JavaScript",
+    "status": "Individual project",
+    "problem": "A calculator needs to keep a partially entered expression visible between button presses and recover it if the browser reloads.",
+    "architecture": [
+      "Keypad events",
+      "Expression string",
+      "Display and local storage"
+    ],
+    "focus": [
+      "One expression holds the current input. A shared display function redraws the value after changes.",
+      "The browser saves the expression under a single storage key and reads it on startup."
+    ],
+    "features": [
+      [
+        "Keypad",
+        "Number and operator buttons append to the expression."
+      ],
+      [
+        "Result",
+        "The equals control replaces the expression with its result."
+      ],
+      [
+        "Clear",
+        "The reset action clears the current calculation and stored value."
+      ]
+    ],
+    "contributions": [
+      "Connected the keypad to a shared input function.",
+      "Implemented display updates and browser storage for the current calculation."
+    ],
+    "quality": "Enter 12 + 3, reload before pressing equals and check for 15 after evaluation. Clear the result and reload again. An incomplete expression is an important error-handling case.",
+    "outcome": "The calculator restores unfinished work between visits. A future improvement would replace dynamic expression evaluation with a dedicated arithmetic parser."
+  },
+  "todo-list": {
+    "role": "Frontend developer",
+    "scope": "Web / JavaScript",
+    "status": "Individual project",
+    "problem": "A short daily list needs a quick way to pair a task with a date and remove the correct row even when two tasks have the same name.",
+    "architecture": [
+      "HTML form",
+      "JavaScript array",
+      "List renderer",
+      "Browser DOM"
+    ],
+    "focus": [
+      "Each entry keeps its name and due date together.",
+      "After a deletion, the renderer rebuilds the rows so the remaining buttons use the updated array positions."
+    ],
+    "features": [
+      [
+        "Task entry",
+        "The form collects a name and date together."
+      ],
+      [
+        "List view",
+        "Each row shows the task beside its due date."
+      ],
+      [
+        "Removal",
+        "The delete button removes one item and refreshes the list."
+      ]
+    ],
+    "contributions": [
+      "Built the task input and date controls.",
+      "Implemented array-based insertion and removal and a shared rendering function."
+    ],
+    "quality": "Add two tasks with the same name and different dates. Delete the first, check the remaining date and then remove the final row.",
+    "outcome": "The page supports quick planning during a browser session. Reloading restores the initial list because changes are held in memory."
+  },
+  "rock-paper-scissors": {
+    "role": "Frontend developer",
+    "scope": "Web / JavaScript",
+    "status": "Individual project",
+    "problem": "Players need to see why they won or lost a round and keep a running score without manually tracking the results.",
+    "architecture": [
+      "Player choice",
+      "Random computer choice",
+      "Round rules",
+      "Score and move display"
+    ],
+    "focus": [
+      "The computer selects a move by dividing a random number range into three equal intervals.",
+      "The score is saved as JSON in local storage and restored when the page opens."
+    ],
+    "features": [
+      [
+        "Round feedback",
+        "The interface displays both moves and the result."
+      ],
+      [
+        "Scoreboard",
+        "Wins, losses and ties accumulate independently."
+      ],
+      [
+        "Reset",
+        "A single action clears the running totals and saved score."
+      ]
+    ],
+    "contributions": [
+      "Separated move selection, round resolution and scoreboard rendering into functions.",
+      "Connected move buttons to the round logic and added persistent scores and reset controls."
+    ],
+    "quality": "Check all nine possible move pairs. Each round should increment exactly one counter. Reload after several rounds, reset the score and reload again.",
+    "outcome": "Players can follow the outcome of each round and resume their score across browser sessions."
+  }
+}
